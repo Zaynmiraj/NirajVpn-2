@@ -9,7 +9,7 @@
     "url": "https://github.com/zaynmiraj"
   },
   "scripts": {
-    "start": "node init && expo start",
+    "start": "expo start",
     "lint": "expo lint",
     "android": "expo run:android",
     "ios": "expo run:ios",
